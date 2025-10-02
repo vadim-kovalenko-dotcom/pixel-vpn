@@ -1,0 +1,10 @@
+- [ ] Create landing page for personal VPN with pixel art.
+- [ ] Design for mobile app/business card format for Telegram.
+- [x] Create `todo.md` file.
+- [x] Create `index.html` file.
+- [x] Create `style.css` file for styling and pixel art.
+- [x] Add content to `index.html` (e.g., VPN name, tagline, key features).
+- [x] Implement pixel art styling in `style.css`.
+- [x] Ensure mobile responsiveness and Telegram app-like appearance.
+- [x] Add a call to action or contact information.
+- [x] Test the landing page.
